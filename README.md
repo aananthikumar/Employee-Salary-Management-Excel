@@ -1,6 +1,5 @@
 # Employee-Salary-Management-Excel
 Employee Salary Management using Microsoft Excel.
-# Employee Salary Management using Microsoft Excel
 
 ## Project Overview
 This is a beginner-level Excel project completed during my learning journey to understand employee salary management and data analysis.
